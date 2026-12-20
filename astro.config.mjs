@@ -129,7 +129,7 @@ export default defineConfig({
 						{
 							label: 'Manual Transmission',
 							items: [
-								{ slug: 'transmission/manual/getrag-s6s-420g' },
+								{ slug: 'transmission/manual/zf-s5d-320z' },
 								{ slug: 'transmission/manual/fluid-change' },
 								{ slug: 'transmission/manual/shift-linkage' },
 								{ slug: 'transmission/manual/short-shift-kit' },

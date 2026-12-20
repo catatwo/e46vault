@@ -12,14 +12,18 @@ Relays are electromechanical switches that allow low-current circuits to control
 | Relay | Location | Function |
 |-------|----------|----------|
 | DME main relay | E-box | Powers DME and fuel injectors |
-| Fuel pump relay | E-box / behind glove box | Powers fuel pump |
-| Fan relay | E-box | Controls auxiliary cooling fan |
-| AC compressor relay | E-box | Engages AC compressor clutch |
-| Secondary air pump relay | E-box | Powers SAP motor |
-| Starter relay | E-box | Engages starter motor |
+| Fuel pump relay (K6300) | Behind glove box (relay carrier) | Powers fuel pump |
+| Transmission (EGS) relay | E-box | Powers transmission control module |
+| Reversing light relay | E-box | Powers reverse lights |
+| Wiper relay | E-box | Controls wiper motor |
 | Horn relay | Behind glove box | Powers horn |
-| Window relay | Behind glove box | Powers window motors |
-| Wiper relay | Behind glove box | Controls wiper motor |
+
+## Notes
+
+- **There is no discrete starter relay.** The starter's terminal 50 crank signal is switched through the EWS immobilizer — a no-crank condition points to the EWS, ignition switch, or wiring, not a relay.
+- **ABS/DSC relays** are integrated into the hydraulic unit in the engine bay and are not separately replaceable.
+- **Power windows** are driven directly by the General Module (GM5) behind the glove box — there is no separate window relay.
+- **Auxiliary cooling fan** on the 330i is a DME-controlled variable-speed fan with an integrated output stage, fed by a 50A fuse in the glove box panel.
 
 ## Testing Relays
 

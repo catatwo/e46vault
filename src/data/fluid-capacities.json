@@ -12,7 +12,7 @@
       "specification": "5W-30 or 0W-30 (BMW LL-01 approved)",
       "capacity": "7.5 liters (7.9 US quarts)",
       "interval": "7,500 miles / 12 months",
-      "notes": "AWD models require 1 liter more than RWD due to oil pan design. With filter change."
+      "notes": "Per Bentley manual and pre-facelift xi owner's manuals (larger pan clearing the front axle). Later xi owner's manuals list 6.2L — fill ~6.5L, then verify on dipstick. With filter change."
     },
     {
       "system": "Coolant",
@@ -22,32 +22,39 @@
       "notes": "Total system capacity per Bentley manual. Use distilled water only. Phosphate/nitrate-free ethylene glycol antifreeze."
     },
     {
-      "system": "Manual Transmission (GS6-37BZ 6-speed)",
+      "system": "Manual Transmission (ZF S5D 320Z 5-speed, standard)",
       "specification": "MTF-LT-2 (75W-80 GL-4)",
-      "capacity": "1.5 liters (1.6 US quarts)",
+      "capacity": "1.2 liters oil change / 1.3 liters dry fill",
       "interval": "60,000 miles",
-      "notes": "Fill until fluid runs from fill hole. Earlier 330i models may have 5-speed Getrag (1.0L) or ZF (1.2L). Original factory fill was MTF-LT-1."
+      "notes": "Standard 330i/Ci/xi manual gearbox. Fill until fluid runs from fill hole. Original factory fill was MTF-LT-1; MTF-LT-2 supersedes it."
+    },
+    {
+      "system": "Manual Transmission (GS6-37BZ 6-speed — ZHP / late Euro)",
+      "specification": "MTF-LT-2 (75W-80 GL-4)",
+      "capacity": "1.5 liters service fill / 1.6 liters dry fill",
+      "interval": "60,000 miles",
+      "notes": "Fitted only to ZHP (Performance Package) and ~03/2003+ European 330i/Ci. Fill until fluid runs from fill hole."
     },
     {
       "system": "Automatic Transmission (ZF 5HP19 / A5S 325Z)",
       "specification": "Esso LT 71141 (ZF Lifeguard 5)",
       "capacity": "9.0 liters total / 4.0 liters drain & fill",
       "interval": "60,000 miles",
-      "notes": "Pre-facelift 330i (to ~03/2003). Drain & fill capacity per Bentley manual. ZF considers this a lifetime fill, but periodic service extends life. Check level at 38°C via fill plug."
+      "notes": "330i/Ci produced to ~03/2003. Drain & fill capacity per Bentley manual. ZF considers this a lifetime fill, but periodic service extends life. Check level at 30-50°C via fill plug."
     },
     {
       "system": "Automatic Transmission (GM 5L40-E / A5S 390R)",
       "specification": "Texaco ETL 8072B or Dexron VI",
       "capacity": "9.0 liters total / 4.0 liters drain & fill",
       "interval": "60,000 miles",
-      "notes": "Facelift 330i (from ~03/2003) and all 330xi. Do NOT use ZF fluid in GM transmission — different specifications."
+      "notes": "330i/Ci produced from ~03/2003 and all 330xi. Do NOT use ZF fluid in GM transmission — different specifications."
     },
     {
       "system": "Differential (open, RWD)",
       "specification": "SAE 75W-90 synthetic (BMW SAF-XO)",
-      "capacity": "0.9 liters (0.95 US quarts)",
+      "capacity": "1.1 liters (1.16 US quarts)",
       "interval": "60,000 miles",
-      "notes": "Fill until fluid runs from fill hole. AWD rear diff: 1.0 liter. See separate entries for AWD front diff and transfer case."
+      "notes": "188mm medium-case diff (330i/Ci). Fill until fluid runs from fill hole. AWD rear diff: 1.0 liter. See separate entries for AWD front diff and transfer case."
     },
     {
       "system": "Differential (LSD)",

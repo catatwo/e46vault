@@ -14,7 +14,7 @@
     {
       "name": "Cooling System",
       "parts": [
-        { "partNumber": "11 53 1 437 040", "description": "Water pump (mechanical)", "superseded": null, "notes": "Stewart or OEM recommended" },
+        { "partNumber": "11 51 7 527 910", "description": "Water pump (mechanical)", "superseded": null, "notes": "Stewart or OEM recommended. Metal impeller preferred." },
         { "partNumber": "11 53 7 509 227", "description": "Thermostat (97°C)", "superseded": null, "notes": "Wahler OEM" },
         { "partNumber": "17 11 9 071 518", "description": "Radiator (manual trans)", "superseded": null, "notes": "Behr OEM" },
         { "partNumber": "17 11 9 071 519", "description": "Radiator (auto trans)", "superseded": null, "notes": "Includes ATF cooler" },
@@ -60,8 +60,8 @@
     {
       "name": "HVAC",
       "parts": [
-        { "partNumber": "64 31 9 071 935", "description": "Cabin air filter (set of 2)", "superseded": null, "notes": "Replace every 15k miles" },
-        { "partNumber": "64 11 8 369 805", "description": "Heater control valve", "superseded": null, "notes": "Auxiliary water pump" }
+        { "partNumber": "64 31 9 071 935", "description": "Cabin air filter (microfilter, single)", "superseded": null, "notes": "E46 uses one filter, in the cowl housing. Replace every 15k miles. Charcoal upgrade: 64 31 9 257 504." },
+        { "partNumber": "64 11 8 369 805", "description": "Heater control valve", "superseded": null, "notes": "Coolant flow valve — the auxiliary water pump is a separate part" }
       ]
     },
     {

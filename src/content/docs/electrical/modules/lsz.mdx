@@ -1,22 +1,31 @@
 ---
 title: LSZ (Light Switching Center)
-description: Light Switching Center module for the BMW E46 — headlight switch and auto-light functions.
+description: Light Switching Center module for the BMW E46 — exterior lighting control and bulb monitoring.
 sidebar:
   order: 5
 ---
 
-The LSZ (Licht Schalter Zentrum) is the module integrated into the headlight switch stalk on the left side of the steering column.
+The LSZ (Licht Schalter Zentrum) is the module integrated behind the rotary headlight switch in the dashboard, to the left of the steering wheel. It is not a column stalk — the switch knob and the control module are one dash-mounted unit. On the E46 the LSZ performs the exterior-lighting duties that a separate LCM handles on the E38/E39.
 
 ## Functions
 
-- Headlight on/off switching
+- Headlight on/off switching (low beam, parking lights)
 - Fog light activation
 - Instrument dimmer control
+- Bulb monitoring and failure warnings
 - Auto-headlight function (if equipped with rain/light sensor)
-- Parking light activation
+- Daytime running lights and welcome lights (coded features)
 
 ## Common Issues
 
 - Headlight switch intermittent contact
+- Bulb failure warning when no bulb is blown (module sensitivity, or low-draw LED bulbs)
 - Fog light activation failure
 - Auto-headlight malfunction (often the rain/light sensor, not the LSZ itself)
+
+## Coding Options
+
+The LSZ can be coded for:
+- Daytime running lights (DRL)
+- US/Euro lighting spec
+- Welcome lights (headlights on unlock)

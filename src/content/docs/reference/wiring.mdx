@@ -13,14 +13,14 @@ BMW uses a consistent wire color coding system across models:
 
 | Color | Abbreviation | Typical Use |
 |-------|-------------|-------------|
-| Red | RT | Ignition-switched power (KL15) |
-| Green | GN | Battery-direct power (KL30) |
+| Red | RT | Battery-direct power (KL30, constant) |
+| Green | GN | Ignition-switched power (KL15) |
 | Brown | BR | Ground |
 | Blue | BL | Signal/data wires |
-| Yellow | GE | Lighting circuits |
+| Yellow | GE | Lighting circuits; PT-CAN twisted pair |
 | White | WS | Various signals |
-| Gray | GR | CAN-bus high |
-| Black | SW | CAN-bus low, ground |
+| Gray | GR | Various signals |
+| Black | SW | Various circuits (ground is brown, not black) |
 | Violet | VI | Sensor signals |
 
 ## CAN-Bus System
@@ -28,7 +28,7 @@ BMW uses a consistent wire color coding system across models:
 The E46 uses K-Bus (body) and D-Bus (diagnostic) networks:
 - **K-Bus**: Body electronics (doors, windows, IHKA, radio) — single wire
 - **D-Bus**: Diagnostic communication — OBD-II port
-- **PT-CAN** (later models): Powertrain CAN for DME/transmission
+- **PT-CAN**: Powertrain CAN for DME/transmission — a yellow-based twisted pair
 
 ## OBD-II Pin-Out
 

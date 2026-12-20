@@ -11,11 +11,10 @@ The E46 uses a distributed electrical architecture with multiple control modules
 
 | Module | Abbreviation | Function |
 |--------|-------------|----------|
-| Digital Motor Electronics | DME (MS43) | Engine management |
+| Digital Motor Electronics | DME (MS43, later MS45) | Engine management |
 | Electronic Immobilizer | EWS | Anti-theft, key authentication |
-| General Module | GM/ZKE | Central body electronics |
-| Light Control Module | LCM | Exterior and interior lighting |
-| Light Switching Center | LSZ | Headlight switch module |
+| General Module | GM/ZKE | Central body electronics, interior lighting |
+| Light Switching Center | LSZ | Exterior lighting control and bulb monitoring — integrated behind the rotary headlight switch (the E46 has no separate LCM) |
 | Instrument Cluster | IKE | Gauges, warning lights, trip computer |
 | IHKA | IHKA | Climate control |
 | ABS/DSC | ABS/DSC | Anti-lock brakes and stability |
@@ -25,11 +24,11 @@ The E46 uses a distributed electrical architecture with multiple control modules
 ## Communication Buses
 
 - **CAN-bus (high speed)**: DME, EGS, ABS/DSC, instrument cluster — 500 kbit/s
-- **K-bus (low speed)**: Body electronics (GM, LCM, IHKA, radio) — 9.6 kbit/s
+- **K-bus (low speed)**: Body electronics (GM, LSZ, IHKA, radio) — 9.6 kbit/s
 - **D-bus (diagnostic)**: OBD-II port to gateway module
 
 ## Battery and Charging
 
 - **Battery**: 80Ah, located in trunk (right side)
-- **Alternator**: 120A (Bosch)
+- **Alternator**: 120A (Bosch or Valeo; some cars have a 140A Valeo)
 - **System voltage**: 12V nominal, ~14.2V with engine running

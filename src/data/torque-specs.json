@@ -152,7 +152,7 @@
     {
       "name": "Differential",
       "specs": [
-        { "component": "Differential fill/drain plug", "value": 70, "unit": "Nm", "notes": "Metal seal ring. With rubber O-ring: 60 Nm." },
+        { "component": "Differential fill/drain plug", "value": 65, "unit": "Nm", "notes": "Metal seal ring. With rubber O-ring: 60 Nm." },
         { "component": "Differential to subframe front (M12)", "value": 110, "unit": "Nm", "notes": "" },
         { "component": "Differential to subframe rear (M14)", "value": 174, "unit": "Nm", "notes": "" },
         { "component": "Differential cover bolts (M10)", "value": 45, "unit": "Nm", "notes": "8.8 grade. 10.9 grade: 55 Nm." },

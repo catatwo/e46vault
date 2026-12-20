@@ -1,37 +1,24 @@
 ---
 title: LCM (Light Control Module)
-description: Light Control Module for the BMW E46 — headlight, tail light, and indicator management.
+description: Why the BMW E46 has no separate Light Control Module — light control lives in the LSZ.
 sidebar:
   order: 4
 ---
 
-The LCM (Licht Control Modul) manages all exterior lighting functions and monitors bulb status.
+**The E46 does not have a separate LCM.** The stand-alone Light Control Module (LCM/LKM) mounted in the footwell is an E38 7-series / E39 5-series component. On the E46, the equivalent functions — exterior lighting control and bulb monitoring — are handled by the **LSZ (Light Switching Center)**, a module integrated behind the rotary headlight switch in the dashboard.
 
-## Functions
+## Where the "LCM" functions live on the E46
 
-- Headlight control (low beam, high beam, flash-to-pass)
-- Tail light and brake light control
-- Turn signal control
-- Fog light control
-- Daytime running lights (if coded)
-- Bulb monitoring and failure warnings
-- Automatic headlights (with RLS sensor)
-- Welcome lights (coded feature)
+- **Exterior lighting and bulb monitoring**: LSZ, behind the headlight switch in the dash — see the [LSZ page](/e46vault/electrical/modules/lsz/)
+- **Interior lighting** (dome, footwell, vanity): General Module (GM5), behind the glove box
 
-## Location
+## Common Misdiagnosis
 
-Driver's side footwell, behind the left kick panel.
+Guides written for the E39 often point to a light module in the driver's footwell — on the E46 there is nothing there but wiring. Water intrusion into the passenger footwell (clogged drains, leaking cowl) damages the **GM5** behind the glove box, not a light module.
 
-## Common Issues
+## Coding
 
-- Bulb failure warning when no bulb is blown (module sensitivity)
-- Intermittent lighting issues
-- Module failure after water intrusion (driver's footwell leaks)
-
-## Coding Options
-
-The LCM can be coded for:
+The lighting features that E39 owners code in the LCM are coded in the E46's LSZ:
 - Daytime running lights (DRL)
 - US/Euro lighting spec
-- Welcome lights (headlights flash on unlock)
-- Corner light behavior
+- Welcome lights (headlights on unlock)

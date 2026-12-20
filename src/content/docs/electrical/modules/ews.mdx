@@ -10,14 +10,14 @@ The EWS is BMW's electronic immobilizer system that prevents the engine from sta
 ## How It Works
 
 1. Key is inserted into ignition
-2. EWS module reads the transponder chip in the key head
-3. EWS authenticates the key ISN (Individual Serial Number)
-4. EWS sends start-enabled signal to DME via rolling code
+2. EWS module reads the transponder chip in the key head via the ring antenna
+3. EWS authenticates the key with a rolling-code challenge to the transponder
+4. EWS releases the start via the ISN (Individual Serial Number) — the secret it shares with the DME
 5. DME enables fuel injection and ignition
 
 ## Components
 
-- **EWS module**: Located behind the glove box
+- **EWS module**: Located above the pedals, under the steering column
 - **Key transponder**: Passive chip in the key head
 - **Ring antenna**: Around the ignition lock cylinder
 - **DME link**: EWS and DME share aligned ISN codes
